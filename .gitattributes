@@ -1,0 +1,7 @@
+# Make GitHub Linguist count the code files for the language bar.
+# Both files are already detectable by extension (.py, .ipynb); this
+# states it explicitly so a stale/missing language bar is re-computed
+# on the next push. It does not change the ratio: Python 14,530 bytes
+# (53%) and Jupyter Notebook 12,937 bytes (47%), counted code-files-only.
+happiness_analysis.py linguist-detectable=true
+world-happiness-data-analysis-2019.ipynb linguist-detectable=true

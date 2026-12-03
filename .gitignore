@@ -1,0 +1,9 @@
+# Generated outputs — created only when you run the code.
+# outputs/README.md is kept: it explains how to generate them.
+outputs/*.xlsx
+outputs/*.md
+!outputs/README.md
+outputs/charts/*.png
+__pycache__/
+.venv/
+.ipynb_checkpoints/
